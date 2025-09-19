@@ -1,0 +1,92 @@
+
+
+/* container for the cards */
+.dashboard-container .summary-cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 12px;
+}
+
+/* .summary-card circular and centered */
+.dashboard-container .summary-card {
+  width: 180px;
+  height: 180px;
+  min-width: 140px;
+  min-height: 140px;
+  border-radius: 50%;
+  box-sizing: border-box;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #1f2937; /* dark text */
+  background: #ffffff;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* hover effect */
+.dashboard-container .summary-card:hover {
+  transform: translateY(-8px) scale(1.04);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.18);
+}
+
+/* icon inside the circle */
+.dashboard-container .summary-card .card-icon {
+  font-size: 36px;
+  margin-bottom: 8px;
+  line-height: 1;
+}
+
+/* headings and values */
+.dashboard-container .summary-card .card-content h3 {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.dashboard-container .summary-card .card-value {
+  margin-top: 8px;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+/* background colors  */
+.dashboard-container .summary-cards .summary-card:nth-child(1) {
+  background: linear-gradient(135deg,#e3f2fd 0%, #bbdefb 100%);
+  color: #0b3d91;
+}
+.dashboard-container .summary-cards .summary-card:nth-child(2) {
+  background: linear-gradient(135deg,#fff3e0 0%, #ffe0b2 100%);
+  color: #7a4a00;
+}
+.dashboard-container .summary-cards .summary-card:nth-child(3) {
+  background: linear-gradient(135deg,#e8f5e9 0%, #c8e6c9 100%);
+  color: #1b5e20;
+}
+.dashboard-container .summary-cards .summary-card:nth-child(4) {
+  background: linear-gradient(135deg,#f3e5f5 0%, #e1bee7 100%);
+  color: #4a148c;
+}
+
+/*  shrink circles */
+@media (max-width: 640px) {
+  .dashboard-container .summary-card {
+    width: 140px;
+    height: 140px;
+    padding: 12px;
+  }
+  .dashboard-container .summary-card .card-icon {
+    font-size: 28px;
+  }
+  .dashboard-container .summary-card .card-value {
+    font-size: 1.05rem;
+  }
+}
